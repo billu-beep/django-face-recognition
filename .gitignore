@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 Screenshot*.png
 IMG_9710.JPEG
+
+models/*.dat
+models/*.bz2
